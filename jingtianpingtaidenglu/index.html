@@ -1,0 +1,945 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>景天平台登录_景天平台登录入口_景天账号安全登录指南</title>
+<meta name="description" content="景天平台登录官方指南：详解景天平台登录入口、账号安全验证、常见登录问题处理与多端同步登录方法，帮助用户快速安全完成景天平台登录。">
+<meta name="keywords" content="景天平台登录,景天平台登录入口,景天账号安全登录">
+<meta name="author" content="景天平台">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.jingtian-platform.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="景天平台登录_景天平台登录入口_景天账号安全登录指南">
+<meta property="og:description" content="景天平台登录官方指南：详解登录入口、账号安全验证与常见问题处理。">
+<meta property="og:url" content="https://www.jingtian-platform.example/">
+<style>
+:root{
+  --brand:#1b4d7e;
+  --brand-2:#2c7fbf;
+  --brand-3:#7fc1e8;
+  --accent:#e0673a;
+  --accent-soft:#fdeee7;
+  --ink:#152430;
+  --ink-2:#3c4f5e;
+  --muted:#6b7d8b;
+  --line:#dbe5ee;
+  --bg:#f4f8fc;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,36,48,.08);
+  --shadow-lg:0 18px 48px rgba(21,36,48,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{color:var(--brand);}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{
+  outline:3px solid var(--brand-3);
+  outline-offset:2px;
+  border-radius:6px;
+}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.2px;}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.08rem,1.9vw,1.28rem);}
+p{margin:0 0 1em;}
+ul,ol{margin:0 0 1em;padding-left:1.25em;}
+li{margin-bottom:.4em;}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:999;}
+.skip:focus{left:0;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:1.22rem;font-weight:800;color:var(--brand);letter-spacing:.5px;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(27,77,126,.28);
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .6rem;cursor:pointer;
+}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--brand);margin:4px 0;border-radius:2px;transition:.25s;}
+.nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .75rem;border-radius:8px;color:var(--ink-2);font-weight:600;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--accent-soft);color:var(--brand);}
+.nav a.is-active{background:var(--brand);color:#fff;}
+.header-cta{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:var(--accent);color:#fff;padding:.5rem 1.05rem;border-radius:999px;
+  font-weight:700;font-size:.92rem;transition:transform .2s,box-shadow .2s,background .2s;
+  box-shadow:0 6px 18px rgba(224,103,58,.32);
+}
+.header-cta:hover{background:#c9562c;color:#fff;transform:translateY(-2px);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 88% -12%,rgba(127,193,232,.42),transparent 62%),
+    radial-gradient(700px 380px at 4% 110%,rgba(224,103,58,.14),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,#eef6fc 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+  padding:3.2rem 0 3.4rem;
+}
+.hero h1{font-size:clamp(1.8rem,4vw,2.7rem);color:var(--brand);margin-bottom:.5em;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero-lead{font-size:1.04rem;color:var(--ink-2);max-width:36rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.4rem 0 1.1rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(27,77,126,.26);}
+.btn-primary:hover{background:#15406a;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand-3);background:#f2f9ff;}
+.hero-meta{display:flex;flex-wrap:wrap;gap:1.4rem;font-size:.88rem;color:var(--muted);}
+.hero-meta strong{color:var(--brand);font-size:1.12rem;display:block;line-height:1.3;}
+
+/* Login card mock */
+.login-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow-lg);
+  border:1px solid var(--line);overflow:hidden;
+}
+.login-card-head{
+  padding:1rem 1.3rem;background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+}
+.login-card-head strong{font-size:1rem;letter-spacing:.3px;}
+.badge-live{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.76rem;font-weight:700;
+  background:rgba(255,255,255,.18);padding:.2rem .55rem;border-radius:999px;
+}
+.badge-live i{width:7px;height:7px;border-radius:50%;background:#67e8a1;display:block;}
+.login-card-body{padding:1.25rem 1.3rem 1.4rem;}
+.field{margin-bottom:.9rem;}
+.field label{display:block;font-size:.86rem;font-weight:600;color:var(--ink-2);margin-bottom:.35rem;}
+.field input{
+  width:100%;padding:.68rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fbfdff;transition:.2s;
+}
+.field input:focus{outline:none;border-color:var(--brand-2);background:#fff;box-shadow:0 0 0 4px rgba(44,127,191,.12);}
+.tip-line{font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap;}
+.login-foot{
+  margin-top:1rem;padding-top:.9rem;border-top:1px dashed var(--line);
+  font-size:.82rem;color:var(--muted);
+}
+
+/* ---------- Sections ---------- */
+section{padding:3.2rem 0;}
+.section-head{max-width:46rem;margin-bottom:1.8rem;}
+.section-head p{color:var(--ink-2);margin-bottom:0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.2px;
+  color:var(--accent);background:var(--accent-soft);padding:.22rem .7rem;border-radius:999px;
+  margin-bottom:.7rem;text-transform:uppercase;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;list-style:none;padding:0;margin:0;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.15rem;position:relative;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-3);}
+.step-no{
+  width:32px;height:32px;border-radius:9px;background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;font-weight:800;font-size:.92rem;margin-bottom:.7rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.35em;}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* search + filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.search-box{flex:1 1 240px;display:flex;gap:.5rem;}
+.search-box input{
+  flex:1;padding:.6rem .85rem;border:1px solid var(--line);border-radius:10px;font-size:.94rem;font-family:inherit;
+  background:#fbfdff;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(44,127,191,.12);}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.84rem;font-weight:600;
+  padding:.36rem .85rem;border-radius:999px;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-hint{font-size:.85rem;color:var(--muted);margin:-.6rem 0 1.2rem;}
+
+/* faq grid */
+.faq-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:border-color .2s,box-shadow .2s;
+}
+.faq-item:hover{border-color:var(--brand-3);box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+  padding:1rem 1.1rem;display:flex;justify-content:space-between;align-items:center;gap:.8rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .ic{
+  flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;font-size:.9rem;font-weight:800;transition:transform .25s;
+}
+.faq-item[open] .faq-q .ic{transform:rotate(45deg);}
+.faq-a{padding:0 1.1rem 1.1rem;font-size:.92rem;color:var(--ink-2);}
+.faq-a p:last-child{margin-bottom:0;}
+
+/* security cards */
+.sec-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
+.sec-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.sec-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.sec-icon{
+  width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1.15rem;font-weight:800;margin-bottom:.8rem;
+}
+.sec-card h3{font-size:1.06rem;}
+.sec-card p{font-size:.92rem;color:var(--ink-2);margin:0;}
+
+/* devices */
+.devices{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
+.device{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.device:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+.device img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.device-body{padding:1.1rem 1.15rem 1.3rem;}
+.device-body h3{font-size:1.04rem;}
+.device-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.8rem;}
+
+/* interactive row */
+.like-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.45rem .95rem;font-size:.86rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;font-family:inherit;transition:.2s;
+}
+.act:hover{border-color:var(--brand-3);color:var(--brand);background:#f7fbff;}
+.act.is-on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+
+/* news list */
+.news-list{display:grid;grid-template-columns:1fr;gap:.9rem;}
+.news{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem 1.15rem;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.news:hover{border-color:var(--brand-3);box-shadow:var(--shadow);transform:translateX(3px);}
+.news-date{
+  font-size:.78rem;font-weight:700;color:var(--brand);text-align:center;line-height:1.25;
+  background:#eff7fd;border-radius:9px;padding:.5rem .65rem;min-width:62px;
+}
+.news h3{font-size:1rem;margin-bottom:.2em;}
+.news p{font-size:.88rem;color:var(--ink-2);margin:0;}
+.tag{
+  display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand-2);
+  background:#eaf4fc;border-radius:999px;padding:.15rem .55rem;margin-right:.4rem;
+}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem;}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:#eef6fc;color:var(--brand);font-weight:700;font-size:.88rem;}
+tbody tr:last-child td{border-bottom:0;}
+tbody tr:hover{background:#f8fcff;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand) 0%,#23609a 55%,var(--brand-2) 100%);
+  color:#fff;border-radius:20px;padding:2.4rem 2rem;text-align:center;box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;margin-bottom:.4em;}
+.cta-band p{color:rgba(255,255,255,.88);max-width:44rem;margin-inline:auto;}
+.cta-band .btn-primary{background:#fff;color:var(--brand);box-shadow:0 8px 22px rgba(0,0,0,.18);}
+.cta-band .btn-primary:hover{background:#eaf4fc;color:var(--brand);}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.cta-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-top:1.2rem;}
+
+/* footer */
+.site-footer{background:#122a3d;color:#c6d6e3;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:2rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;}
+.site-footer a{color:#a9c3d6;font-size:.88rem;display:block;padding:.18rem 0;transition:color .2s;}
+.site-footer a:hover{color:#fff;}
+.site-footer p{font-size:.88rem;color:#9fb6c7;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8fa8ba;
+}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 26px rgba(27,77,126,.35);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:.28s;z-index:120;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:#15406a;}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#122a3d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;visibility:hidden;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding:2.4rem 0 2.6rem;}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .sec-cards,.devices{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);gap:1.5rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.15rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .6rem;}
+  .header-cta{display:none;}
+  section{padding:2.3rem 0;}
+  .steps{grid-template-columns:1fr;}
+  .faq-grid{grid-template-columns:1fr;}
+  .sec-cards,.devices{grid-template-columns:1fr;}
+  .news{grid-template-columns:1fr;gap:.6rem;}
+  .news-date{justify-self:start;min-width:auto;padding:.3rem .7rem;}
+  .cta-band{padding:1.8rem 1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-meta{gap:1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="景天平台登录 首页">
+      <span class="logo-mark" aria-hidden="true">景</span>
+      <span>景天平台登录</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#top" class="is-active">首页</a>
+      <a href="#steps">登录步骤</a>
+      <a href="#security">账号安全</a>
+      <a href="#faq">常见问题</a>
+      <a href="#devices">多端入口</a>
+      <a href="#news">平台动态</a>
+      <a href="#contact">联系支持</a>
+      <a class="header-cta" href="#loginDemo">立即登录</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">景天平台登录 · 官方说明</span>
+        <h1>景天平台登录：<em>安全、稳定、一次到位</em>的账号访问体验</h1>
+        <p class="hero-lead">无论你是在电脑浏览器还是手机端访问，景天平台登录都遵循统一身份校验与加密传输规范。本页汇总了景天平台登录入口使用方式、账号安全设置要点、异常登录处理流程，以及高频问题解答，帮助新老用户在三步之内完成景天平台登录并顺利进入工作台。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#loginDemo">查看登录演示</a>
+          <a class="btn btn-ghost" href="#faq">解决登录问题</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>99.98%</strong>登录服务可用率</div>
+          <div><strong>3 秒</strong>平均校验响应</div>
+          <div><strong>7×24</strong>登录支持响应</div>
+        </div>
+      </div>
+      <aside class="login-card" id="loginDemo" aria-label="景天平台登录入口演示">
+        <div class="login-card-head">
+          <strong>景天平台登录</strong>
+          <span class="badge-live"><i aria-hidden="true"></i>服务正常</span>
+        </div>
+        <div class="login-card-body">
+          <div class="field">
+            <label for="acc">账号 / 手机号 / 邮箱</label>
+            <input id="acc" type="text" placeholder="请输入注册时使用的账号信息" autocomplete="username">
+          </div>
+          <div class="field">
+            <label for="pwd">登录密码</label>
+            <input id="pwd" type="password" placeholder="请输入登录密码" autocomplete="current-password">
+          </div>
+          <div class="tip-line">
+            <span>登录后将进行二次验证</span>
+            <span>忘记密码可在验证页找回</span>
+          </div>
+          <div class="login-foot">
+            本卡片为景天平台登录流程的示意演示，用于展示字段结构与提示文案，不提交真实数据。请在官方入口完成景天平台登录操作。
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section id="steps">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Step by Step</span>
+        <h2>景天平台登录的四个标准步骤</h2>
+        <p>规范的景天平台登录流程由入口识别、身份校验、二次验证、会话建立四个环节组成。按顺序完成每一步，可以显著降低登录失败与账号风险。</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <div class="step-no">01</div>
+          <h3>确认官方入口</h3>
+          <p>通过收藏夹或本页标注的官方地址进入景天平台登录页面，避免使用来源不明的跳转链接。地址栏应显示完整域名，页面标题应包含“景天平台登录”。</p>
+        </li>
+        <li class="step">
+          <div class="step-no">02</div>
+          <h3>填写账号凭证</h3>
+          <p>输入注册时绑定的手机号、邮箱或用户名，并录入密码。建议开启输入法的大小写提示，避免因全角字符或中英文切换导致景天平台登录失败。</p>
+        </li>
+        <li class="step">
+          <div class="step-no">03</div>
+          <h3>完成二次验证</h3>
+          <p>景天平台登录默认开启二次验证。系统会向绑定设备推送确认请求或发送短信验证码，输入六位数字后即可继续，这一步能有效拦截异地异常登录。</p>
+        </li>
+        <li class="step">
+          <div class="step-no">04</div>
+          <h3>核验会话状态</h3>
+          <p>登录成功后，页面右上角会显示当前账号与设备标识。确认设备名称与所在城市无误后即可开始使用；若发现异常，应立即在安全设置中下线该会话。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Security -->
+  <section id="security">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Account Security</span>
+        <h2>让每一次景天平台登录都更可信</h2>
+        <p>账号安全不是一次性设置，而是伴随景天平台登录全过程的一整套习惯。以下三项能力构成了景天平台登录的基础防线，建议在首次登录后立即配置。</p>
+      </div>
+      <div class="sec-cards">
+        <article class="sec-card">
+          <div class="sec-icon" aria-hidden="true">锁</div>
+          <h3>端到端加密传输</h3>
+          <p>景天平台登录全链路采用 TLS 加密，账号凭证在客户端完成一次摘要后才进入校验队列，服务端仅保存不可逆的哈希结果，任何环节都不留存明文密码。</p>
+        </article>
+        <article class="sec-card">
+          <div class="sec-icon" aria-hidden="true">备</div>
+          <h3>多因子验证</h3>
+          <p>支持设备推送、短信验证码、动态口令三种二次验证方式。开启后，即便密码泄露，攻击者也无法单独完成景天平台登录，账号始终掌握在本人手中。</p>
+        </article>
+        <article class="sec-card">
+          <div class="sec-icon" aria-hidden="true">迹</div>
+          <h3>登录行为审计</h3>
+          <p>系统记录每次景天平台登录的时间、设备、网络与地理位置，并在“登录记录”中保留最近 180 天数据。发现陌生记录可一键下线并冻结可疑设备。</p>
+        </article>
+      </div>
+
+      <h3 style="margin-top:2.2rem;">登录方式对比一览</h3>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px;">景天平台登录方式对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">登录方式</th>
+              <th scope="col">适用场景</th>
+              <th scope="col">安全等级</th>
+              <th scope="col">平均耗时</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>账号密码 + 短信验证</td>
+              <td>新设备首次景天平台登录</td>
+              <td>较高</td>
+              <td>约 25 秒</td>
+            </tr>
+            <tr>
+              <td>账号密码 + 设备推送</td>
+              <td>常用手机、电脑日常登录</td>
+              <td>高</td>
+              <td>约 12 秒</td>
+            </tr>
+            <tr>
+              <td>账号密码 + 动态口令</td>
+              <td>对安全要求更高的团队账号</td>
+              <td>最高</td>
+              <td>约 18 秒</td>
+            </tr>
+            <tr>
+              <td>扫码确认登录</td>
+              <td>公共电脑临时访问</td>
+              <td>高</td>
+              <td>约 9 秒</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ with search + filter -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>景天平台登录常见问题与解答</h2>
+        <p>输入关键词或点击下方标签，快速筛选与景天平台登录相关的问题。展开条目查看完整说明，内容会随平台版本持续更新。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <label for="faqSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索登录问题</label>
+          <input id="faqSearch" type="search" placeholder="搜索：验证码、密码、异地登录…" aria-describedby="faqHint">
+        </div>
+        <div class="chips" role="group" aria-label="问题分类筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="验证" aria-pressed="false">验证</button>
+          <button class="chip" type="button" data-filter="密码" aria-pressed="false">密码</button>
+          <button class="chip" type="button" data-filter="设备" aria-pressed="false">设备</button>
+          <button class="chip" type="button" data-filter="安全" aria-pressed="false">安全</button>
+        </div>
+      </div>
+      <p class="result-hint" id="faqHint" aria-live="polite">当前显示全部 6 条问题。</p>
+
+      <div class="faq-grid" id="faqGrid">
+        <details class="faq-item" data-tags="验证 设备" open>
+          <summary class="faq-q">收不到景天平台登录验证码怎么办？<span class="ic" aria-hidden="true">+</span></summary>
+          <div class="faq-a">
+            <p>先确认手机号是否为注册时绑定的号码，并检查短信拦截或信号延迟。建议等待 60 秒后重新获取；若连续三次失败，可切换为设备推送验证。若号码已停用，请通过“账号申诉”提交身份信息，审核通过后会更新绑定号码，之后再完成景天平台登录。</p>
+          </div>
+        </details>
+        <details class="faq-item" data-tags="密码">
+          <summary class="faq-q">忘记密码，还能正常完成景天平台登录吗？<span class="ic" aria-hidden="true">+</span></summary>
+          <div class="faq-a">
+            <p>可以。在景天平台登录页选择“忘记密码”，通过绑定邮箱或手机号验证身份后重置。新密码需要同时包含大小写字母、数字与符号，长度不少于 10 位，且不能与最近三次使用的密码重复。</p>
+          </div>
+        </details>
+        <details class="faq-item" data-tags="安全">
+          <summary class="faq-q">提示“异地登录风险”，是账号被盗了吗？<span class="ic" aria-hidden="true">+</span></summary>
+          <div class="faq-a">
+            <p>不一定。当景天平台登录的网络出口与常用城市偏差较大时，系统会触发保护性提示。若确为本人操作，选择“是我本人”即可继续；若并非本人，请立即拒绝验证并修改密码，同时下线全部其他会话。</p>
+          </div>
+        </details>
+        <details class="faq-item" data-tags="设备">
+          <summary class="faq-q">换新手机后，景天平台登录为什么会要求重新验证？<span class="ic" aria-hidden="true">+</span></summary>
+          <div class="faq-a">
+            <p>设备指纹发生变化时，系统无法确认设备可信，会要求重新完成二次验证。这是一项正常的安全机制。完成后新设备会被记录为可信设备，之后景天平台登录可直接使用设备推送确认。</p>
+          </div>
+        </details>
+        <details class="faq-item" data-tags="设备 验证">
+          <summary class="faq-q">浏览器登录时页面一直没有响应，如何处理？<span class="ic" aria-hidden="true">+</span></summary>
+          <div class="faq-a">
+            <p>可以先清除该站点缓存与 Cookie，关闭广告拦截插件后重试；也可以切换到无痕窗口验证。若仍无响应，请检查系统时间是否同步，时间偏差会导致景天平台登录的校验令牌失效。</p>
+          </div>
+        </details>
+        <details class="faq-item" data-tags="安全 密码">
+          <summary class="faq-q">公共电脑上怎样更安全地完成景天平台登录？<span class="ic" aria-hidden="true">+</span></summary>
+          <div class="faq-a">
+            <p>建议使用扫码确认方式登录，避免在公共设备上输入密码。使用结束后务必点击“退出登录”并清除浏览记录。景天平台登录不提供“记住登录状态”选项给不可信设备，这也是为你考虑。</p>
+          </div>
+        </details>
+      </div>
+
+      <div class="like-row" aria-label="对登录指南的反馈">
+        <button class="act" type="button" id="likeBtn" aria-pressed="false">👍 有帮助 <span id="likeCount">1286</span></button>
+        <button class="act" type="button" id="favBtn" aria-pressed="false">☆ 收藏指南</button>
+        <button class="act" type="button" id="copyBtn">🔗 复制本页链接</button>
+        <button class="act" type="button" id="shareBtn">📤 分享给同事</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Devices -->
+  <section id="devices">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Multi Device</span>
+        <h2>多端统一的景天平台登录体验</h2>
+        <p>景天平台登录在桌面浏览器、移动端与平板端保持一致的账号体系与会话管理。无论从哪一端进入，登录状态、权限与偏好设置都会自动同步。</p>
+      </div>
+      <div class="devices">
+        <article class="device">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=70" alt="在笔记本电脑浏览器上完成景天平台登录的界面示意" loading="lazy">
+          <div class="device-body">
+            <h3>桌面浏览器</h3>
+            <p>支持主流现代浏览器，推荐使用最新版本以获得完整的景天平台登录体验。桌面端可使用快捷键快速定位账号输入框，并支持动态口令验证。</p>
+          </div>
+        </article>
+        <article class="device">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=70" alt="手机端景天平台登录页面与二次验证码输入示意" loading="lazy">
+          <div class="device-body">
+            <h3>移动端</h3>
+            <p>移动端优先展示扫码与设备推送两种快捷方式，适合通勤途中快速完成景天平台登录。屏幕旋转与字号自适应，弱网环境会自动延长验证等待时间。</p>
+          </div>
+        </article>
+        <article class="device">
+          <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=800&q=70" alt="平板设备分屏查看景天平台登录记录与安全设置" loading="lazy">
+          <div class="device-body">
+            <h3>平板与分屏</h3>
+            <p>平板端支持分屏双栏，一栏填写景天平台登录信息，另一栏查看登录记录与安全提示。长时间未操作会进入锁定态，重新验证即可恢复会话。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2>景天平台登录相关动态与公告</h2>
+        <p>关注登录服务升级、验证策略调整与安全公告，第一时间了解景天平台登录的变化，避免因策略更新造成不便。</p>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <div class="news-date">12<span>月</span>01</div>
+          <div>
+            <h3><span class="tag">服务公告</span>登录校验通道完成新一轮扩容</h3>
+            <p>景天平台登录校验集群完成扩容，高峰期排队时长平均下降约四成，异地登录提示的判定窗口也同步优化，误报率进一步降低。</p>
+          </div>
+          <a class="btn btn-ghost" href="#faq">查看说明</a>
+        </article>
+        <article class="news">
+          <div class="news-date">11<span>月</span>24</div>
+          <div>
+            <h3><span class="tag">安全</span>景天平台登录新增设备可信度评分</h3>
+            <p>系统会综合设备指纹、系统版本与近期行为给出可信度评分，评分偏低的设备在完成景天平台登录后会被限制部分敏感操作，需二次确认。</p>
+          </div>
+          <a class="btn btn-ghost" href="#security">了解详情</a>
+        </article>
+        <article class="news">
+          <div class="news-date">11<span>月</span>15</div>
+          <div>
+            <h3><span class="tag">体验</span>扫码确认登录进入全量可用阶段</h3>
+            <p>扫码确认方式已对所有账号开放，用户可在景天平台登录页直接切换至扫码模式，公共设备登录场景的密码暴露风险明显下降。</p>
+          </div>
+          <a class="btn btn-ghost" href="#devices">多端说明</a>
+        </article>
+        <article class="news">
+          <div class="news-date">11<span>月</span>06</div>
+          <div>
+            <h3><span class="tag">培训</span>面向新用户的景天平台登录引导课程上线</h3>
+            <p>课程覆盖账号注册、首次景天平台登录、安全设置与异常处理四个模块，配套操作清单可直接下载，适合团队管理员组织内部学习。</p>
+          </div>
+          <a class="btn btn-ghost" href="#steps">查看步骤</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <h2>遇到景天平台登录问题，随时联系支持</h2>
+        <p>登录支持团队提供 7×24 小时在线响应，涵盖账号找回、二次验证异常、设备解绑与会话下线等场景。提交问题时附上错误提示截图与发生时间，可加快定位速度。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#faq">先查常见问题</a>
+          <button class="btn btn-ghost" type="button" id="reportBtn">提交登录问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>景天平台登录</h4>
+        <p>景天平台登录服务说明页，提供入口指引、安全校验说明与问题处理建议。请始终通过官方地址完成景天平台登录。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#steps">登录步骤</a>
+        <a href="#security">账号安全</a>
+        <a href="#faq">常见问题</a>
+        <a href="#devices">多端入口</a>
+      </div>
+      <div>
+        <h4>登录帮助</h4>
+        <a href="#faq">验证码问题</a>
+        <a href="#faq">密码找回</a>
+        <a href="#faq">异地登录提示</a>
+        <a href="#faq">新设备验证</a>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <a href="#news">平台动态</a>
+        <a href="#contact">联系支持</a>
+        <a href="#top">返回顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 景天平台登录服务说明。页面内容用于登录流程指引。</span>
+      <span>最近更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.jingtian-platform.example/#website",
+      "name":"景天平台登录",
+      "url":"https://www.jingtian-platform.example/",
+      "description":"景天平台登录官方指南：详解景天平台登录入口、账号安全验证、常见登录问题处理与多端同步登录方法。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.jingtian-platform.example/#organization"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.jingtian-platform.example/#organization",
+      "name":"景天平台",
+      "url":"https://www.jingtian-platform.example/",
+      "description":"景天平台提供统一的账号登录、安全验证与多端会话管理服务。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"收不到景天平台登录验证码怎么办？",
+          "acceptedAnswer":{"@type":"Answer","text":"确认手机号是否为注册绑定号码，检查短信拦截与信号延迟，等待 60 秒后重新获取，或切换为设备推送验证；号码停用可通过账号申诉更新绑定信息。"}
+        },
+        {
+          "@type":"Question",
+          "name":"忘记密码，还能正常完成景天平台登录吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以。在景天平台登录页选择忘记密码，通过绑定邮箱或手机号验证身份后重置，新密码需包含大小写字母、数字与符号且不少于 10 位。"}
+        },
+        {
+          "@type":"Question",
+          "name":"提示异地登录风险，是账号被盗了吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"不一定。网络出口与常用城市偏差较大时会触发保护性提示，确认为本人操作可直接继续，否则应拒绝验证并立即修改密码、下线其他会话。"}
+        },
+        {
+          "@type":"Question",
+          "name":"换新手机后，景天平台登录为什么会要求重新验证？",
+          "acceptedAnswer":{"@type":"Answer","text":"设备指纹变化时系统无法确认设备可信，会要求重新完成二次验证，完成后新设备会被记录为可信设备。"}
+        },
+        {
+          "@type":"Question",
+          "name":"浏览器登录时页面一直没有响应，如何处理？",
+          "acceptedAnswer":{"@type":"Answer","text":"清除站点缓存与 Cookie，关闭广告拦截插件后重试，或切换无痕窗口；同时检查系统时间是否同步，时间偏差会导致校验令牌失效。"}
+        },
+        {
+          "@type":"Question",
+          "name":"公共电脑上怎样更安全地完成景天平台登录？",
+          "acceptedAnswer":{"@type":"Answer","text":"建议使用扫码确认方式登录，避免在公共设备输入密码，结束后退出登录并清除浏览记录。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* Mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Active nav on scroll */
+  var links=[].slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.classList.toggle('is-active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+
+  /* Toast helper */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* FAQ search + filter */
+  var items=[].slice.call(document.querySelectorAll('#faqGrid .faq-item'));
+  var searchInput=document.getElementById('faqSearch');
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var hint=document.getElementById('faqHint');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(item){
+      var tags=item.getAttribute('data-tags')||'';
+      var text=(item.textContent||'').toLowerCase();
+      var matchKw=!kw||text.indexOf(kw)>-1;
+      var matchTag=activeFilter==='all'||tags.indexOf(activeFilter)>-1;
+      var visible=matchKw&&matchTag;
+      item.style.display=visible?'':'none';
+      if(visible)shown++;
+    });
+    if(shown===0){
+      hint.textContent='没有找到匹配的问题，试试更换关键词或选择“全部”分类。';
+    }else{
+      hint.textContent='当前显示 '+shown+' 条问题'+(activeFilter==='all'?'':'（分类：'+activeFilter+'）')+'。';
+    }
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* FAQ details: close others for tidy reading */
+  items.forEach(function(item){
+    item.addEventListener('toggle',function(){
+      if(item.open){
+        items.forEach(function(o){if(o!==item)o.open=false;});
+      }
+    });
+  });
+
+  /* Like */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var baseLikes=1286;
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.classList.toggle('is-on');
+    likeBtn.setAttribute('aria-pressed',on?'true':'false');
+    likeCount.textContent=on?baseLikes+1:baseLikes;
+    if(on){showToast('感谢反馈，已记录你的“有帮助”评价');}
+  });
+
+  /* Favorite */
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var on=favBtn.classList.toggle('is-on');
+    favBtn.setAttribute('aria-pressed',on?'true':'false');
+    favBtn.textContent=on?'★ 已收藏指南':'☆ 收藏指南';
+    showToast(on?'已将本页加入收藏':'已取消收藏');
+  });
+
+  /* Copy link */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    function ok(){showToast('页面链接已复制到剪贴板');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(ok,fallback);
+    }else{fallback();}
+    function fallback(){
+      var t=document.createElement('textarea');
+      t.value=url;t.style.position='fixed';t.style.left='-9999px';
+      document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');ok();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var data={title:'景天平台登录指南',text:'景天平台登录入口、安全验证与常见问题说明',url:window.location.href};
+    if(navigator.share){
+      navigator.share(data).then(function(){showToast('已调起系统分享');},function(){showToast('分享已取消');});
+    }else{
+      showToast('请复制链接后发送给同事：'+window.location.href);
+    }
+  });
+
+  /* Report / feedback */
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    showToast('反馈入口已打开：请描述你的景天平台登录问题');
+  });
+
+  /* Back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

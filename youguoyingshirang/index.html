@@ -1,0 +1,1028 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>佑果影视_影视制作与影像内容服务_影像创作团队</title>
+<meta name="description" content="佑果影视专注影视制作与影像内容服务，提供宣传片、纪录片、短视频拍摄与后期制作，自有影棚与专业团队，助力品牌讲好故事。">
+<meta name="keywords" content="佑果影视,影视制作,宣传片拍摄,纪录片制作,短视频拍摄,后期制作">
+<meta property="og:title" content="佑果影视_影视制作与影像内容服务_影像创作团队">
+<meta property="og:description" content="佑果影视专注影视制作与影像内容服务，提供宣传片、纪录片、短视频拍摄与后期制作。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#154c49;
+  --brand-light:#3fa39c;
+  --accent:#d97706;
+  --accent-soft:#fbbf24;
+  --ink:#122023;
+  --ink-2:#3a4a4d;
+  --line:#d9e2e1;
+  --bg:#f5f9f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,76,73,.10);
+  --shadow-lg:0 14px 40px rgba(21,76,73,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .15vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+h2{font-size:clamp(1.4rem,1.1rem + 1.1vw,2rem);}
+h3{font-size:clamp(1.1rem,.95rem + .5vw,1.35rem);}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.15em;}
+.wrap{width:min(1200px,92vw);margin-inline:auto;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,249,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1.05rem,1rem + .4vw,1.3rem);
+  color:var(--brand-dark);letter-spacing:.02em;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand-light),var(--brand-dark));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,111,107,.35);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+}
+.site-nav{display:flex;align-items:center;gap:.15rem;flex-wrap:wrap;}
+.site-nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .22s,color .22s,transform .22s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:rgba(31,111,107,.1);color:var(--brand-dark);text-decoration:none;transform:translateY(-1px);}
+.site-nav a.active{background:var(--brand);color:#fff;}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.6rem,5vw,5rem) 0 clamp(2.4rem,4vw,4rem);
+  background:
+    radial-gradient(120% 120% at 82% 8%,rgba(63,163,156,.28) 0%,rgba(63,163,156,0) 55%),
+    radial-gradient(90% 90% at 6% 96%,rgba(217,119,6,.16) 0%,rgba(217,119,6,0) 60%),
+    linear-gradient(180deg,#eef7f6 0%,#f5f9f8 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center;}
+.hero h1{font-size:clamp(1.75rem,1.3rem + 2.2vw,2.9rem);color:var(--brand-dark);}
+.hero h1 span{color:var(--accent);}
+.hero .lead{font-size:clamp(1rem,.95rem + .3vw,1.14rem);color:var(--ink-2);max-width:46ch;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.35rem;border-radius:999px;font-weight:600;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,107,.28);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand-light);transform:translateY(-2px);text-decoration:none;}
+.hero-media{position:relative;}
+.hero-media img{border-radius:20px;box-shadow:var(--shadow-lg);}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.1rem;background:#fff;border-radius:14px;
+  padding:.65rem .95rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;
+  font-size:.85rem;color:var(--ink-2);max-width:min(78%,280px);
+}
+.hero-badge b{color:var(--brand-dark);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;padding-top:1.2rem;border-top:1px dashed var(--line);}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2;}
+.hero-stats div span{font-size:.85rem;color:var(--ink-2);}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.4rem,4.5vw,4.2rem) 0;}
+.section-head{max-width:62ch;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-2);}
+.alt-bg{background:#eaf3f2;}
+
+.grid{display:grid;gap:clamp(1rem,2vw,1.6rem);}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(21,76,73,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--brand-light);}
+.card h3{color:var(--brand-dark);margin-bottom:.5rem;}
+.card p{font-size:.94rem;color:var(--ink-2);margin-bottom:.5rem;}
+.icon-badge{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;margin-bottom:.9rem;
+  background:linear-gradient(140deg,rgba(63,163,156,.18),rgba(31,111,107,.14));
+  color:var(--brand-dark);font-weight:800;font-size:1.05rem;
+}
+
+/* ---------- work / filter ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.chip:hover{transform:translateY(-1px);border-color:var(--brand-light);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .5rem .32rem .9rem;background:#fff;min-width:min(100%,260px);
+}
+.search-box input{border:none;outline:none;font:inherit;font-size:.92rem;background:transparent;padding:.25rem 0;width:100%;color:var(--ink);}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.3rem .85rem;
+  font-size:.85rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.filter-hint{font-size:.86rem;color:var(--ink-2);margin:-.6rem 0 1.2rem;}
+
+.work-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+.work-card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#eaf3f2;}
+.work-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.work-card:hover .thumb img{transform:scale(1.06);}
+.work-card .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,32,35,.78);color:#fff;
+  font-size:.76rem;padding:.2rem .65rem;border-radius:999px;letter-spacing:.03em;
+}
+.work-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.work-body h3{font-size:1.05rem;margin:0;color:var(--brand-dark);}
+.work-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1;}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--ink-2);}
+.like-btn,.save-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .7rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.3rem;transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.like-btn:hover,.save-btn:hover{transform:translateY(-1px);border-color:var(--brand-light);}
+.like-btn.liked{background:#fdeaea;border-color:#f4b6b6;color:#b42318;}
+.like-btn.liked .ico{transform:scale(1.15);}
+.save-btn.saved{background:#eaf6f4;border-color:var(--brand-light);color:var(--brand-dark);}
+.ico{display:inline-block;transition:transform .2s;}
+.empty-state{
+  display:none;padding:2rem;text-align:center;color:var(--ink-2);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-state.show{display:block;}
+
+/* ---------- process ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.3rem;
+  position:relative;transition:border-color .25s,transform .25s;
+}
+.step:hover{border-color:var(--brand-light);transform:translateY(-3px);}
+.step .num{
+  font-size:.8rem;font-weight:800;color:#fff;background:var(--brand);
+  width:30px;height:30px;border-radius:50%;display:grid;place-items:center;margin-bottom:.8rem;
+}
+.step h3{font-size:1.03rem;color:var(--brand-dark);margin-bottom:.4rem;}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.7rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .2s,box-shadow .2s;}
+.faq-item.open{border-color:var(--brand-light);box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;font:inherit;font-weight:600;
+  color:var(--brand-dark);padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:rgba(31,111,107,.05);}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-light);flex:0 0 auto;}
+.faq-item.open .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;font-size:.93rem;color:var(--ink-2);}
+
+/* ---------- article/news ---------- */
+.news{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,2.5vw,2.2rem);}
+.news-list{display:grid;gap:.9rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;
+  display:grid;grid-template-columns:auto 1fr;gap:.9rem;transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:var(--brand-light);transform:translateX(3px);}
+.news-date{
+  font-size:.78rem;font-weight:700;color:var(--brand);background:#eaf3f2;border-radius:8px;
+  padding:.3rem .55rem;height:fit-content;white-space:nowrap;
+}
+.news-item h3{font-size:1rem;margin:0 0 .25rem;color:var(--ink);}
+.news-item p{font-size:.88rem;color:var(--ink-2);margin:0;}
+.aside-card{
+  background:linear-gradient(160deg,var(--brand-dark),#1d5f5c);color:#fff;border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.aside-card h3{color:#fff;}
+.aside-card p{color:rgba(255,255,255,.86);font-size:.92rem;}
+.aside-card ul{padding-left:1.1em;font-size:.92rem;color:rgba(255,255,255,.9);}
+.aside-card .btn{background:#fff;color:var(--brand-dark);margin-top:.6rem;}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;}
+.about-grid img{border-radius:18px;box-shadow:var(--shadow);}
+.about-list{display:grid;gap:.75rem;padding:0;list-style:none;margin:0;}
+.about-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  font-size:.93rem;color:var(--ink-2);
+}
+.about-list li strong{color:var(--brand-dark);}
+
+/* ---------- form ---------- */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.4rem);}
+form{display:grid;gap:.9rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;}
+label{font-size:.88rem;font-weight:600;color:var(--ink-2);display:block;margin-bottom:.3rem;}
+input,select,textarea{
+  width:100%;font:inherit;font-size:.94rem;padding:.6rem .8rem;border:1px solid var(--line);
+  border-radius:10px;background:#fbfdfd;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(63,163,156,.18);}
+textarea{min-height:110px;resize:vertical;}
+.form-note{font-size:.82rem;color:var(--ink-2);}
+.contact-info ul{list-style:none;padding:0;display:grid;gap:.7rem;}
+.contact-info li{font-size:.93rem;color:var(--ink-2);}
+.contact-info strong{color:var(--brand-dark);}
+
+/* ---------- footer ---------- */
+.site-footer{background:#102b2a;color:rgba(255,255,255,.78);padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+.site-footer a{color:rgba(255,255,255,.78);font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.footer-brand p{font-size:.9rem;color:rgba(255,255,255,.68);max-width:38ch;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:rgba(255,255,255,.6);
+}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  display:grid;place-items:center;box-shadow:0 8px 22px rgba(31,111,107,.4);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .3s,transform .3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:rgba(18,32,35,.92);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:90;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(16,43,42,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;padding:1rem;z-index:100;
+}
+.modal-backdrop.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+  animation:pop .25s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97);}to{opacity:1;transform:none;}}
+.modal h3{color:var(--brand-dark);margin-bottom:.6rem;}
+.modal p{font-size:.93rem;color:var(--ink-2);}
+.modal-close{
+  float:right;border:none;background:#eaf3f2;color:var(--brand-dark);border-radius:50%;
+  width:32px;height:32px;cursor:pointer;font-size:1rem;font-family:inherit;
+}
+.modal-close:hover{background:var(--brand-light);color:#fff;}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-media{order:-1;}
+  .news{grid-template-columns:1fr;}
+  .about-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .site-nav{
+    flex-direction:column;align-items:stretch;width:100%;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    position:absolute;left:0;right:0;top:100%;background:#f5f9f8;
+    border-bottom:1px solid var(--line);padding:0 2rem;
+  }
+  .site-nav.open{max-height:420px;padding:.6rem 2rem 1rem;}
+  .site-nav a{padding:.6rem .4rem;border-radius:8px;}
+  .g3,.steps{grid-template-columns:1fr;}
+  .g2{grid-template-columns:1fr;}
+  .contact-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (max-width:520px){
+  .g4{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-badge{position:static;margin-top:.8rem;max-width:100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="佑果影视 首页">
+      <span class="mark">YG</span>
+      佑果影视
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#services">服务内容</a>
+      <a href="#works">作品案例</a>
+      <a href="#process">制作流程</a>
+      <a href="#studio">团队与影棚</a>
+      <a href="#news">行业资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>佑果影视，让每一帧<span>影像</span>都有说服力</h1>
+        <p class="lead">佑果影视是一支专注影视制作与影像内容服务的创作团队，业务覆盖企业宣传片、品牌微电影、纪录片、短视频拍摄与全流程后期制作。从策划提案到成片交付，我们用镜头把品牌的观点、人物的故事与产品的细节讲清楚。</p>
+        <div class="hero-cta">
+          <a href="#works" class="btn btn-primary">查看代表作品</a>
+          <a href="#contact" class="btn btn-ghost">免费获取拍摄方案</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12年</strong><span>影视制作经验</span></div>
+          <div><strong>640+</strong><span>已完成影视项目</span></div>
+          <div><strong>36人</strong><span>自有编导与后期团队</span></div>
+          <div><strong>2座</strong><span>自有实景与蓝箱影棚</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="佑果影视摄制组在片场架设电影摄影机进行宣传片拍摄" loading="eager" width="900" height="600">
+        <div class="hero-badge">
+          <span>🎬</span>
+          <span><b>全流程自有团队</b><br>编导、摄影、灯光、后期一体化交付</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Services</span>
+        <h2>佑果影视的核心服务：从策略到成片的一体化影视制作</h2>
+        <p>影像不是把画面拍漂亮就结束了。佑果影视更关注内容与传播目标之间的匹配——一段三分钟的宣传片，应该在第一分钟就让人记住企业的核心能力；一条三十秒的短视频，需要在开头三秒内完成注意力捕获。我们把这种判断拆解成可执行的服务模块。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon-badge">01</div>
+          <h3>品牌形象宣传片</h3>
+          <p>面向企业官网、展会与招商场景，提供从脚本策划、分镜设计到拍摄执行的一体化宣传片制作服务。佑果影视擅长处理技术型企业「说不清优势」的难题，用画面结构代替堆砌台词。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">02</div>
+          <h3>产品与商业广告</h3>
+          <p>包含产品功能演示、微距质感镜头、棚拍静物与场景化使用演绎。影棚配套可控灯光与转台设备，可满足化妆品、食品、数码与工业部件的精细呈现要求。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">03</div>
+          <h3>纪录片与人物访谈</h3>
+          <p>采用轻量化摄制方案，适合匠人故事、工厂实录、团队纪念与地方文化主题。佑果影视在同期声采集与叙事剪辑上投入更多时间，让真实感成为片子的底色。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">04</div>
+          <h3>短视频批量拍摄</h3>
+          <p>为内容团队提供稳定的短视频拍摄产能，按周规划选题、场景与拍摄节奏，输出适配多个平台画幅的成片，减少反复沟通与返工成本。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">05</div>
+          <h3>后期制作与调色</h3>
+          <p>剪辑、配音、字幕、动效包装、声音设计与一级校色均在自有后期团队完成。团队熟悉各平台审片节奏，可按需交付母版与多版本压缩规格。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">06</div>
+          <h3>活动现场摄制</h3>
+          <p>覆盖发布会、年会、论坛与展览的多种机位摄制，含延时、多机切换与当日快剪需求，活动结束当天即可产出可发布的短视频与图片素材。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Portfolio</span>
+        <h2>代表作品与影视制作案例</h2>
+        <p>以下为佑果影视近年完成的影视制作项目节选。可点击标签筛选，或直接在搜索框输入片名、行业关键词，快速找到与您需求接近的案例。</p>
+      </div>
+
+      <div class="toolbar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="宣传片" aria-pressed="false">宣传片</button>
+        <button class="chip" data-filter="短视频" aria-pressed="false">短视频</button>
+        <button class="chip" data-filter="纪录片" aria-pressed="false">纪录片</button>
+        <button class="chip" data-filter="活动" aria-pressed="false">活动摄制</button>
+        <div class="search-box">
+          <input type="search" id="workSearch" placeholder="搜索片名或行业…" aria-label="搜索作品">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">共 6 个案例</p>
+
+      <div class="grid g3" id="workGrid">
+
+        <article class="work-card" data-cat="宣传片" data-key="精密制造 企业形象 宣传片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=700&q=70" alt="精密制造企业宣传片拍摄中的机械细节镜头" loading="lazy" width="700" height="440">
+            <span class="tag">宣传片</span>
+          </div>
+          <div class="work-body">
+            <h3>以精度为名 · 精密制造企业形象片</h3>
+            <p>四分钟形象片，围绕「公差」这一核心概念展开叙事，把车间机加工过程与检测实验室镜头交叉剪辑，替代传统流水线罗列式表达。</p>
+            <div class="meta-row">
+              <span>全案策划 / 三机位拍摄</span>
+              <span>
+                <button class="like-btn" data-like="128"><span class="ico">♥</span><span class="count">128</span></button>
+                <button class="save-btn" aria-pressed="false"><span class="ico">☆</span><span class="t">收藏</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="短视频" data-key="咖啡 品牌 短视频 探店">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="咖啡品牌短视频拍摄中的手冲咖啡特写" loading="lazy" width="700" height="440">
+            <span class="tag">短视频</span>
+          </div>
+          <div class="work-body">
+            <h3>一杯的十二时辰 · 咖啡品牌系列短视频</h3>
+            <p>按月批量产出十二支竖版短视频，从烘焙、萃取到门店日常形成连续内容线，为品牌账号沉淀稳定的更新节奏。</p>
+            <div class="meta-row">
+              <span>竖版 / 多场景转换</span>
+              <span>
+                <button class="like-btn" data-like="96"><span class="ico">♥</span><span class="count">96</span></button>
+                <button class="save-btn" aria-pressed="false"><span class="ico">☆</span><span class="t">收藏</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="纪录片" data-key="纪录片 手作 匠人 人文">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="纪录片制作中记录手作匠人工作场景" loading="lazy" width="700" height="440">
+            <span class="tag">纪录片</span>
+          </div>
+          <div class="work-body">
+            <h3>手上的时间 · 手作匠人纪录片</h3>
+            <p>九分钟人物纪录片，采用同期声与长镜头语言，记录两位匠人一年中的工作节奏。佑果影视负责从田野调研到成片调色的全部环节。</p>
+            <div class="meta-row">
+              <span>人物访谈 / 同期声</span>
+              <span>
+                <button class="like-btn" data-like="211"><span class="ico">♥</span><span class="count">211</span></button>
+                <button class="save-btn" aria-pressed="false"><span class="ico">☆</span><span class="t">收藏</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="宣传片" data-key="医疗 科技 宣传片 企业">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=700&q=70" alt="医疗科技企业宣传片拍摄中的实验场景" loading="lazy" width="700" height="440">
+            <span class="tag">宣传片</span>
+          </div>
+          <div class="work-body">
+            <h3>向内而行 · 医疗科技企业宣传片</h3>
+            <p>以研发人员的日常工作为主线，用实验室实景与微观动画结合的方式解释技术原理，用于融资路演与国际展会播放。</p>
+            <div class="meta-row">
+              <span>实景拍摄 / 三维包装</span>
+              <span>
+                <button class="like-btn" data-like="154"><span class="ico">♥</span><span class="count">154</span></button>
+                <button class="save-btn" aria-pressed="false"><span class="ico">☆</span><span class="t">收藏</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="活动" data-key="发布会 活动 摄制 快剪">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=700&q=70" alt="品牌发布会现场活动摄制中的舞台画面" loading="lazy" width="700" height="440">
+            <span class="tag">活动摄制</span>
+          </div>
+          <div class="work-body">
+            <h3>发布之夜 · 年度新品发布会摄制</h3>
+            <p>六机位覆盖主舞台、观众席与后台花絮，活动结束当晚完成九十秒快剪版本，次日提供完整精编与现场图片集。</p>
+            <div class="meta-row">
+              <span>多机位切换 / 当日快剪</span>
+              <span>
+                <button class="like-btn" data-like="73"><span class="ico">♥</span><span class="count">73</span></button>
+                <button class="save-btn" aria-pressed="false"><span class="ico">☆</span><span class="t">收藏</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="短视频" data-key="运动 户外 短视频 生活方式">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=70" alt="户外运动品牌短视频拍摄中的跑者动态镜头" loading="lazy" width="700" height="440">
+            <span class="tag">短视频</span>
+          </div>
+          <div class="work-body">
+            <h3>跑起来 · 运动生活方式短视频</h3>
+            <p>以清晨与傍晚两个时段的光线为脉络，拍摄城市跑者的日常路线，用稳定器跟拍与升格镜头呈现运动状态的轻盈感。</p>
+            <div class="meta-row">
+              <span>稳定器跟拍 / 升格</span>
+              <span>
+                <button class="like-btn" data-like="188"><span class="ico">♥</span><span class="count">188</span></button>
+                <button class="save-btn" aria-pressed="false"><span class="ico">☆</span><span class="t">收藏</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-state" id="emptyState">没有找到匹配的案例，试试更换关键词，例如「宣传片」「纪录片」「短视频」。</div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Workflow</span>
+        <h2>影视制作流程：四个阶段，把创意稳稳落成成片</h2>
+        <p>佑果影视在每一个项目中执行统一的四段式流程，每个阶段都有明确的交付物与确认节点，避免拍摄现场才发现方向偏差。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>需求沟通与策划</h3>
+          <p>与客户确认传播目标、投放场景与时长限制，输出创意方向、脚本大纲与参考片单，形成可讨论的方案文本。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>分镜与筹备</h3>
+          <p>细化分镜脚本、勘景路线、演员与道具清单，制定逐日拍摄计划表，明确天光与场地使用的备选方案。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>拍摄执行</h3>
+          <p>编导、摄影、灯光、录音与制片同步进场，现场即时回看关键镜头，确保素材覆盖度满足后期剪辑需要。</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h3>后期与交付</h3>
+          <p>粗剪确认结构、精剪打磨节奏，随后完成调色、混音、字幕与包装，交付母版及适配各平台的成片规格。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDIO / ABOUT -->
+  <section id="studio" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Team & Studio</span>
+        <h2>团队与影棚：佑果影视的硬件基础与协作方式</h2>
+        <p>影视制作是协作密集型的行业，稳定的团队结构比单次发挥更重要。佑果影视采用项目制编组，核心成员长期固定，外部协作资源经过长期磨合。</p>
+      </div>
+      <div class="about-grid">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="佑果影视摄影棚内灯光与摄影机布置现场" loading="lazy" width="800" height="560">
+        <div>
+          <h3>一座可以针对内容灵活改造的影棚</h3>
+          <p>佑果影视自有影棚约 300 平方米，净高 4.2 米，配备蓝箱、可升降背景架与常用灯光组。棚内支持无缝白背景、深色场景与桌面微距三类基础布光，适合产品广告、人物访谈与静物拍摄。棚外另有备选实景场地十余处，便于在外景与内景之间快速切换。</p>
+          <ul class="about-list">
+            <li><strong>编导组</strong>：负责策略梳理、脚本与分镜，项目全程担任内容把关人。</li>
+            <li><strong>摄制组</strong>：包含摄影指导、摄影助理与灯光组，熟悉稳定器与轨道组合运动拍摄。</li>
+            <li><strong>后期组</strong>：剪辑、调色、动效与声音设计在同一办公室协作，减少往返确认。</li>
+            <li><strong>制片组</strong>：统筹预算、档期与场地，负责拍摄期间的风险预案与时间控制。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Insights</span>
+        <h2>行业资讯与影像创作观察</h2>
+        <p>佑果影视持续整理影视制作行业的变化，包括拍摄技术、平台内容形态与客户需求走向，供内容负责人与市场团队参考。</p>
+      </div>
+      <div class="news">
+        <div class="news-list">
+          <article class="news-item">
+            <span class="news-date">2026.11</span>
+            <div>
+              <h3>横竖双版本交付正在成为宣传片标配</h3>
+              <p>越来越多企业在同一项目中同时需要横版官网片与竖版社交平台版本。佑果影视的做法是在拍摄阶段就为竖版预留构图空间，而不是在后期强行裁切。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <span class="news-date">2026.09</span>
+            <div>
+              <h3>同期声采集质量，正在决定纪录片的可信度</h3>
+              <p>观众对画面瑕疵的容忍度提升，但对含糊不清的人声越来越敏感。佑果影视在纪录片项目中固定配置无线领夹与指向性话筒双备份方案。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <span class="news-date">2026.07</span>
+            <div>
+              <h3>短视频批量生产中的选题节奏管理</h3>
+              <p>内容团队常陷入「每次都从零开始」的循环。以季度为单位规划选题栈，把可复用的场景与镜头提前拍摄，是提升短视频产能的有效路径。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <span class="news-date">2026.05</span>
+            <div>
+              <h3>微距与升格镜头在产品广告中的应用边界</h3>
+              <p>升格能延展动作的细节感，但过度使用会让信息传达变慢。佑果影视通常把升格镜头控制在成片时长的两成以内，保证节奏不拖沓。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <span class="news-date">2026.03</span>
+            <div>
+              <h3>企业宣传片叙事的三种常见结构比较</h3>
+              <p>问题—解决结构适合技术型企业，时间线结构适合有发展历程的品牌，人物线索结构则更容易引发情感共鸣。选择哪种，取决于片子的首要播放场景。</p>
+            </div>
+          </article>
+        </div>
+        <aside class="aside-card">
+          <h3>需要一份针对性的拍摄方案？</h3>
+          <p>告诉佑果影视你的传播目标、预算区间与期望上线时间，我们会在一到两个工作日内提供创意方向、拍摄周期与费用构成的初步说明。</p>
+          <ul>
+            <li>提供脚本大纲与参考片单</li>
+            <li>明确分镜数量与拍摄天数</li>
+            <li>列示后期交付版本与规格</li>
+          </ul>
+          <a href="#contact" class="btn">立即咨询</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于影视制作的常见问题</h2>
+        <p>以下问题来自佑果影视日常与客户的沟通记录，涉及周期、预算、修改次数与交付规格等实际关心的事项。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一支企业宣传片的制作周期通常需要多久？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>从确认创意方向到交付成片，三至五分钟的企业宣传片通常需要四到六周。其中策划与分镜约一周，拍摄一至两天，后期剪辑、调色与包装约两到三周。如果包含三维动画或复杂特效，周期会相应延长。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍摄过程中可以进行多少次修改？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>佑果影视的常规安排是脚本确认前充分沟通，粗剪阶段提供两轮结构性修改，精剪阶段提供两轮细节调整，调色与包装阶段各一轮微调。若需求发生方向性变化，会重新评估工作量与排期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">客户需要提前准备哪些素材与配合事项？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>建议提前准备企业基础资料、过往可用素材、拍摄场地与人员档期信息。涉及厂区或实验室拍摄时，需要协调安全流程与设备吊装权限。人物访谈环节需提前确认受访者档期与团队沟通口径。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成片交付包含哪些文件格式？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>标准交付包括高码率母版文件、适配网页与社交平台的压缩版本、无字幕纯净版以及封面图。若需要竖版与横版双版本，可在项目初期一并说明，以便在拍摄阶段预留构图空间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">短视频批量拍摄的合作方式如何安排？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>佑果影视提供按季度或按月的批量合作方案，双方共同确定选题方向与拍摄日安排。集中拍摄可以摊薄单条成本，也便于统一画面风格。每次拍摄结束后，可在约定工作日内分批交付成片。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2>联系佑果影视，开启你的影像项目</h2>
+        <p>填写下方需求表单，或在工作时间直接来电沟通。我们会先了解背景与目标，再判断适合的影片类型与制作方式，不期望在没有了解需求的情况下给出报价。</p>
+      </div>
+      <div class="contact-grid">
+        <form id="contactForm" novalidate>
+          <div>
+            <label for="cname">您的称呼</label>
+            <input id="cname" name="cname" type="text" placeholder="例如：张女士" required>
+          </div>
+          <div>
+            <label for="corg">公司或团队名称</label>
+            <input id="corg" name="corg" type="text" placeholder="选填">
+          </div>
+          <div>
+            <label for="ctype">项目类型</label>
+            <select id="ctype" name="ctype">
+              <option>企业宣传片</option>
+              <option>产品广告</option>
+              <option>纪录片与人物访谈</option>
+              <option>短视频批量拍摄</option>
+              <option>活动现场摄制</option>
+              <option>后期制作与调色</option>
+            </select>
+          </div>
+          <div>
+            <label for="cmsg">需求简述</label>
+            <textarea id="cmsg" name="cmsg" placeholder="可以描述传播目标、期望时长、上线时间与预算区间"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="justify-content:center;">提交需求</button>
+          <p class="form-note">提交后我们会在一个工作日内与你联系并确认后续安排。</p>
+        </form>
+        <div class="contact-info">
+          <h3>可以直接联系我们</h3>
+          <ul>
+            <li><strong>商务合作：</strong> hello@youguo-film.example</li>
+            <li><strong>项目咨询：</strong> 400-800-0000 转 2（工作日 9:30–18:30）</li>
+            <li><strong>影棚预约：</strong> studio@youguo-film.example</li>
+            <li><strong>办公地址：</strong> 创意园区影像楼三层，影棚位于园区 B 座首层</li>
+            <li><strong>社媒账号：</strong> 搜索「佑果影视」可查看最新拍摄花絮与团队日常</li>
+          </ul>
+          <p style="font-size:.9rem;color:var(--ink-2);margin-top:1rem;">佑果影视关注长期合作，也承接单次项目。无论是品牌升级阶段的形象片，还是内容团队的短视频产能补充，我们都愿意先坐下来聊清楚再做决定。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>佑果影视</h4>
+        <p>专注影视制作与影像内容服务，提供宣传片、纪录片、短视频与后期制作的一体化解决方案，让品牌与个人的故事被准确看见。</p>
+      </div>
+      <div>
+        <h4>服务内容</h4>
+        <ul>
+          <li><a href="#services">品牌形象宣传片</a></li>
+          <li><a href="#services">产品与商业广告</a></li>
+          <li><a href="#services">纪录片与人物访谈</a></li>
+          <li><a href="#services">短视频批量拍摄</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解佑果</h4>
+        <ul>
+          <li><a href="#works">代表作品案例</a></li>
+          <li><a href="#process">影视制作流程</a></li>
+          <li><a href="#studio">团队与影棚</a></li>
+          <li><a href="#news">行业资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">商务合作</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 佑果影视 · 保留所有权利</span>
+      <span>影视制作 / 宣传片拍摄 / 短视频制作 / 后期调色</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提交成功</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"佑果影视",
+  "alternateName":"佑果影视制作",
+  "description":"佑果影视专注影视制作与影像内容服务，提供企业宣传片、产品广告、纪录片、短视频拍摄与后期制作的一体化解决方案。",
+  "url":"https://www.youguo-film.example/",
+  "email":"hello@youguo-film.example",
+  "telephone":"400-800-0000",
+  "foundingDate":"2014",
+  "areaServed":"中国",
+  "knowsAbout":["影视制作","宣传片拍摄","纪录片制作","短视频拍摄","后期调色"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"佑果影视",
+  "url":"https://www.youguo-film.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.youguo-film.example/#works",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* ---------- mobile nav ---------- */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){siteNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* ---------- active nav on scroll ---------- */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('#siteNav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+
+  /* ---------- toast ---------- */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* ---------- works filter + search ---------- */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('workSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  var hint=document.getElementById('filterHint');
+  var emptyState=document.getElementById('emptyState');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var activeFilter='all';
+  var activeKeyword='';
+
+  function applyFilter(){
+    var count=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var key=(card.getAttribute('data-key')+' '+card.querySelector('h3').textContent+' '+card.querySelector('p').textContent).toLowerCase();
+      var matchCat=(activeFilter==='all')||(cat===activeFilter);
+      var matchKey=(activeKeyword==='')||(key.indexOf(activeKeyword)!==-1);
+      var show=matchCat&&matchKey;
+      card.style.display=show?'':'none';
+      if(show) count++;
+    });
+    hint.textContent='共 '+count+' 个案例'+(activeKeyword?'（关键词：'+activeKeyword+'）':'');
+    emptyState.classList.toggle('show',count===0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    activeKeyword=searchInput.value.trim().toLowerCase();
+    applyFilter();
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('input',doSearch);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();doSearch();}});
+
+  /* ---------- like / save ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-like'),10);
+      var countEl=btn.querySelector('.count');
+      var liked=btn.classList.toggle('liked');
+      countEl.textContent=liked?(base+1):base;
+      if(liked) showToast('已点赞，感谢你的喜欢');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.querySelector('.ico').textContent=saved?'★':'☆';
+      btn.querySelector('.t').textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入收藏清单':'已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0px';
+    });
+  });
+
+  /* ---------- form + modal ---------- */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  var modalClose=document.getElementById('modalClose');
+  function openModal(title,body){
+    modalTitle.textContent=title;
+    modalBody.textContent=body;
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){modal.classList.remove('show');}
+  modalClose.addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal) closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape') closeModal();});
+
+  var contactForm=document.getElementById('contactForm');
+  contactForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('cname').value.trim();
+    var type=document.getElementById('ctype').value;
+    if(!name){
+      showToast('请先填写您的称呼');
+      document.getElementById('cname').focus();
+      return;
+    }
+    openModal('需求已收到',name+'，感谢你联系佑果影视。你咨询的「'+type+'」项目，我们会在一个工作日内通过你留下的联系方式与你确认传播目标、排期与预算区间。');
+    contactForm.reset();
+    showToast('提交成功，感谢您的需求');
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
